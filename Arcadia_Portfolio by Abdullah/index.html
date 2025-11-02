@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Arcadia — Portfolio</title>
+    <link rel="icon" href="assets/images/favicon.png">
+    <!-- fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <!-- main styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- top navigation -->
+    <header class="topbar">
+        <div class="wrap">
+            <div class="brand">Portfolio | Arcadia</div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skill Tree</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <!-- theme switcher -->
+                <button id="themeToggle" class="theme-switch" aria-label="Toggle theme">
+                    <span>☀</span><span>🌙</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <!-- main content -->
+    <main>
+        <!-- about me -->
+        <section id="about" class="panel about">
+            <div class="wrap about-inner">
+                <div class="about-text">
+                    <h1 class="title main">ARCADIA</h1>
+                    <p class="tagline">I design and build clean interfaces with subtle motion.</p>
+                    <p>This is my portfolio to show what I can do in design and front-end development.</p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/hero.jpg" alt="About image">
+                </div>
+            </div>
+        </section>
+        <!-- skills section -->
+        <section id="skills" class="panel skills">
+            <div class="wrap">
+                <h2 class="title">My Skill Tree</h2>
+                <div class="skill-tree">
+                    <!-- front-end skills -->
+                    <div class="branch front-end">
+                        <h3>Front-End</h3>
+                        <div class="leaves">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+                        </div>
+                    </div>
+                    <!-- back-end skills -->
+                    <div class="branch back-end">
+                        <h3>Back-End</h3>
+                        <div class="leaves">
+                            <span>Node</span><span>Express</span><span>MongoDB</span><span>REST</span>
+                        </div>
+                    </div>
+                    <!-- tools -->
+                    <div class="branch tools">
+                        <h3>Tools</h3>
+                        <div class="leaves">
+                            <span>Git</span><span>Figma</span><span>VS Code</span><span>Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- projects -->
+        <section id="projects" class="panel projects">
+            <div class="wrap">
+                <h2 class="title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- project 1 -->
+                    <article class="project card">
+                        <div class="project-img"><img src="assets/images/project1.jpg" alt=""></div>
+                        <h3>Studio Launch</h3>
+                        <p>Branding landing page prototype.</p>
+                        <a class="btn" href="#">View</a>
+                    </article>
+                    <!-- project 2 -->
+                    <article class="project card">
+                        <div class="project-img"><img src="assets/images/project2.jpg" alt=""></div>
+                        <h3>Notes App</h3>
+                        <p>Single-page notes app with simple UI.</p>
+                        <a class="btn" href="#">View</a>
+                    </article>
+                    <!-- project 3 -->
+                    <article class="project card">
+                        <div class="project-img"><img src="assets/images/project3.jpg" alt=""></div>
+                        <h3>Gallery Motion</h3>
+                        <p>Experimental gallery with hover effects.</p>
+                        <a class="btn" href="#">View</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- contact me -->
+        <section id="contact" class="panel contact">
+            <div class="wrap">
+                <h2 class="title">Get in Touch</h2>
+                <div class="contact-card">
+                    <form id="contactForm">
+                        <label>Name</label><input type="text" required>
+                        <label>Email</label><input type="email" required>
+                        <label>Message</label><textarea rows="5" required></textarea>
+                        <div class="form-row">
+                            <button class="btn" type="submit">Send</button>
+                            <button type="reset" class="btn ghost">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="sitefoot">
+        <div class="wrap"><small>©2025 Arcadia • Designed by Abdullah • University of Gujrat</small></div>
+    </footer>
+    <!-- main script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
